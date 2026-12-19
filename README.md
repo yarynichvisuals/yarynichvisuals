@@ -1,16 +1,26 @@
-## Hi there 👋
+# Volodymyr Yarynich
 
-<!--
-**yarynichvisuals/yarynichvisuals** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3D product visualisation, animation, video and web design.
 
-Here are some ideas to get you started:
+[Portfolio](https://yarynichvisuals.com/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### Photography and video
+- Château des Charmes — Product photography
+- New York — Personal edit, filming and post-production
+- Invictus Gaming Station — Promotional video
+- Futura Sound — Promotional video
+- Futura Sound × Miss Tara — Promotional video
+
+### 3D visualisation and animation
+- Alpomania — Brand reel and motion design
+- Fragrance & Fashion — Product visualisation and animation
+- Chanel N°19 — Personal product animation
+- Centrum — Product visualisation and animation
+
+### Web
+- MESOX | Aston Medical Group — Website and 3D product animation ([mesox.info](https://mesox.info/))
+- Render House — Studio website and Stripe checkout
+
+Tools: Blender, After Effects, Framer
